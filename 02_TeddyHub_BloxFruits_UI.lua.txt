@@ -319,7 +319,7 @@ local libCreateNoti = function(Setting)
     local colorG = tostring(Library_Function.Getcolor(cache.UIColor['Title Text Color'])[2])
     local colorB = tostring(Library_Function.Getcolor(cache.UIColor['Title Text Color'])[3])
     local color = colorR .. ',' .. colorG .. ',' .. colorB
-    TextLabelNoti.Text = "<font color=\"rgb(" .. color .. ")\">Teddy Hub</font> "..cache.TitleNameNoti
+    TextLabelNoti.Text = "<font color=\"rgb(" .. color .. ")\">VQuan IOS</font> "..cache.TitleNameNoti
 
     TextLabelNoti.Name = "TextLabelNoti"
     TextLabelNoti.Parent = Topnoti
@@ -491,7 +491,7 @@ function Library.CreateMain(Setting)
     local colorG = tostring(Library_Function.Getcolor(cache.UIColor['Title Text Color'])[2])
     local colorB = tostring(Library_Function.Getcolor(cache.UIColor['Title Text Color'])[3])
     local color = colorR .. ',' .. colorG .. ',' .. colorB
-    local displayTitle = tostring(Setting.Title or "Teddy Hub"):gsub("&", "&amp;"):gsub("<", "&lt;"):gsub(">", "&gt;")
+    local displayTitle = tostring(Setting.Title or "VQuan IOS"):gsub("&", "&amp;"):gsub("<", "&lt;"):gsub(">", "&gt;")
     local displayDesc = Setting.Desc or Setting.Subtitle or "- Blox Fruits"
 
     MainContainer = Instance.new("ImageLabel")
