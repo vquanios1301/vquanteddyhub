@@ -35,5 +35,5 @@ local ok, err = pcall(function()
 end)
 
 if not ok then
-    warn("[TeddyHub] load failed: " .. tostring(err))
+    warn("[VQuan IOS] load failed: " .. tostring(err))
 end
